@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Benny's Unisex Clothing blends custom tailoring, bold streetwear, and polished fittings for modern wardrobes." />
+    <title>Benny's Unisex Clothing</title>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#0b0b0b" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home">
+        <span class="brand-mark">B</span>
+        <span>Benny's Unisex Clothing</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#catalog">Catalog</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#customizer">Customizer</a>
+        <a href="#tracking">Tracker</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-small" href="#customizer">Book a fitting</a>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Made-to-measure | Ready-to-wear | Studio appointments</p>
+          <h1>Tailored confidence in a bold red-and-black wardrobe.</h1>
+          <p>
+            Discover custom stitching, premium fabrics, and a seamless booking experience for clients who want fashion that fits their identity.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#customizer">Start your custom order</a>
+            <a class="btn btn-secondary" href="#catalog">Browse the collection</a>
+          </div>
+          <ul class="hero-highlights">
+            <li>Fast measurement intake</li>
+            <li>Live order tracking</li>
+            <li>Private fitting sessions</li>
+          </ul>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card__badge">Featured</div>
+          <h3>Signature tailoring package</h3>
+          <p>2 fittings, fabric consultation, and premium finishing.</p>
+          <div class="stat-row">
+            <div>
+              <strong>24h</strong>
+              <span>Response</span>
+            </div>
+            <div>
+              <strong>95%</strong>
+              <span>Client satisfaction</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <article>
+          <strong>180+</strong>
+          <span>Custom orders completed</span>
+        </article>
+        <article>
+          <strong>12</strong>
+          <span>Signature fabric collections</span>
+        </article>
+        <article>
+          <strong>4.9/5</strong>
+          <span>Average client rating</span>
+        </article>
+      </section>
+
+      <section id="catalog" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Portfolio & Catalog</p>
+          <h2>Modern staples for men, women, and unisex clients.</h2>
+        </div>
+        <div class="filter-row">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="men">Men</button>
+          <button class="filter-btn" data-filter="women">Women</button>
+          <button class="filter-btn" data-filter="unisex">Unisex</button>
+        </div>
+        <div class="card-grid">
+          <article class="product-card" data-category="men">
+            <h3>Tailored Coat</h3>
+            <p>Structured silhouette with a sharp collar and premium lining.</p>
+            <span class="price">#15,000</span>
+          </article>
+          <article class="product-card" data-category="women">
+            <h3>Studio Dress</h3>
+            <p>Fluid drape and sculpted waist for evening-ready polish.</p>
+            <span class="price">#14,000</span>
+          </article>
+          <article class="product-card" data-category="unisex">
+            <h3>Utility Jacket</h3>
+            <p>Everyday layering piece designed for movement and edge.</p>
+            <span class="price">#12,000</span>
+          </article>
+          <article class="product-card" data-category="men">
+            <h3>Relaxed Shirt</h3>
+            <p>Clean-cut shirt with bold, minimalist detailing.</p>
+            <span class="price">#9,000</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="gallery" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Some of my beauty wears</p>
+        </div>
+        <div class="gallery-grid">
+          <article class="gallery-card">
+            <img class="gallery-image" src="images/gallery1.jpeg" alt="Gallery photo 1" />
+            <h3>Photo 1</h3>
+          </article>
+          <article class="gallery-card">
+            <img class="gallery-image" src="images/gallery2.jpeg" alt="Gallery photo 2" />
+            <h3>Photo 2</h3>
+          </article>
+          <article class="gallery-card">
+            <img class="gallery-image" src="images/gallery3.jpeg" alt="Gallery photo 3" />
+            <h3>Photo 3</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Services</p>
+          <h2>Everything clients need to order with confidence.</h2>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <h3>Custom Tailoring</h3>
+            <p>Personalized fitting for jackets, dresses, shirts, and statement pieces.</p>
+          </article>
+          <article class="service-card">
+            <h3>Fabric Consultation</h3>
+            <p>Choose from premium fabrics and finishes that match your style and budget.</p>
+          </article>
+          <article class="service-card">
+            <h3>Quick Booking</h3>
+            <p>Schedule fittings and order pickups with a streamlined booking flow.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="customizer" class="section split-layout">
+        <div>
+          <p class="eyebrow">Measurement Portal</p>
+          <h2>Shape your order with a guided customizer.</h2>
+          <p>Collect the measurements you need, then save your profile for fast re-ordering and clearer tailor instructions.</p>
+        </div>
+        <form id="measurement-form" class="card-form">
+          <div class="form-header">
+            <div class="step-indicator" id="step-indicator">Step 1 of 5</div>
+            <div class="step-title" id="step-title">Profile & preferred fit</div>
+          </div>
+
+          <div class="form-step active" data-step="0">
+            <label>
+              Profile name
+              <input type="text" id="profile-name" placeholder="My Custom Suit Profile" required />
+            </label>
+            <label>
+              Garment category
+              <select id="garment-category" required>
+                <option value="top">Top only</option>
+                <option value="bottom">Trousers/Skirt only</option>
+                <option value="suit">Full 2-Piece Suit/Set</option>
+                <option value="agbada">Agbada/Native Attire</option>
+                <option value="dress">Dress</option>
+              </select>
+            </label>
+            <fieldset class="field-group">
+              <legend>Preferred fit</legend>
+              <div class="fit-grid">
+                <label class="fit-card">
+                  <input type="radio" name="fit-preference" value="slim" checked />
+                  <span class="fit-icon">⚡</span>
+                  <strong>Slim Fit</strong>
+                  <p>Tailored close to the body for a sharp silhouette.</p>
+                </label>
+                <label class="fit-card">
+                  <input type="radio" name="fit-preference" value="regular" />
+                  <span class="fit-icon">📏</span>
+                  <strong>Standard/Regular Fit</strong>
+                  <p>Classic comfort with structured ease.</p>
+                </label>
+                <label class="fit-card">
+                  <input type="radio" name="fit-preference" value="relaxed" />
+                  <span class="fit-icon">☁️</span>
+                  <strong>Relaxed/Oversized Fit</strong>
+                  <p>Roomy proportions for effortless movement.</p>
+                </label>
+              </div>
+            </fieldset>
+            <div class="toggle-row">
+              <div class="unit-toggle">
+                <span class="toggle-label">Preferred unit:</span>
+                <button type="button" class="unit-option active" data-unit="in">Inches (in)</button>
+                <button type="button" class="unit-option" data-unit="cm">Centimeters (cm)</button>
+              </div>
+              <fieldset class="gender-group">
+                <legend>Wearer type</legend>
+                <label><input type="radio" name="wearer-type" value="men" checked /> Menswear</label>
+                <label><input type="radio" name="wearer-type" value="women" /> Womenswear</label>
+                <label><input type="radio" name="wearer-type" value="unisex" /> Unisex</label>
+              </fieldset>
+            </div>
+          </div>
+
+          <div class="form-step" data-step="1">
+            <label>
+              Shoulder width
+              <input type="number" id="shoulder-width" placeholder="42" required />
+            </label>
+            <label>
+              Chest / bust (fullest part)
+              <input type="number" id="chest-bust" placeholder="88" required />
+            </label>
+            <label class="hidden" id="underbust-field">
+              Underbust
+              <input type="number" id="underbust" placeholder="80" />
+            </label>
+            <label>
+              Shirt / top length
+              <input type="number" id="top-length" placeholder="70" required />
+            </label>
+            <label>
+              Neck circumference
+              <input type="number" id="neck-circumference" placeholder="38" required />
+            </label>
+          </div>
+
+          <div class="form-step" data-step="2">
+            <div class="option-row">
+              <span class="toggle-label">Sleeve length type</span>
+              <label class="option-pill active"><input type="radio" name="sleeve-length-type" value="short" checked /> Short Sleeve</label>
+              <label class="option-pill"><input type="radio" name="sleeve-length-type" value="threequarter" /> Three-Quarter</label>
+              <label class="option-pill"><input type="radio" name="sleeve-length-type" value="long" /> Long Sleeve</label>
+            </div>
+            <label>
+              Full sleeve length
+              <input type="number" id="sleeve-length" placeholder="60" required />
+            </label>
+            <label>
+              Bicep circumference
+              <input type="number" id="bicep" placeholder="32" required />
+            </label>
+            <label>
+              Wrist / cuff size
+              <input type="number" id="wrist" placeholder="18" required />
+            </label>
+          </div>
+
+          <div class="form-step" data-step="3">
+            <label>
+              Natural waist
+              <input type="number" id="natural-waist" placeholder="72" required />
+            </label>
+            <label>
+              Hips (fullest part)
+              <input type="number" id="hips" placeholder="96" required />
+            </label>
+            <label>
+              Trouser / skirt length
+              <input type="number" id="lower-length" placeholder="104" required />
+            </label>
+            <label>
+              Inseam length
+              <input type="number" id="inseam" placeholder="78" required />
+            </label>
+            <div class="inline-inputs">
+              <label>
+                Thigh circumference
+                <input type="number" id="thigh" placeholder="58" required />
+              </label>
+              <label>
+                Ankle opening
+                <input type="number" id="ankle" placeholder="22" required />
+              </label>
+            </div>
+          </div>
+
+          <div class="form-step" data-step="4">
+            <div class="file-grid">
+              <label class="file-upload">
+                <span>Front photo (optional)</span>
+                <input type="file" id="photo-front" accept="image/*" />
+              </label>
+              <label class="file-upload">
+                <span>Side photo (optional)</span>
+                <input type="file" id="photo-side" accept="image/*" />
+              </label>
+              <label class="file-upload">
+                <span>Back photo (optional)</span>
+                <input type="file" id="photo-back" accept="image/*" />
+              </label>
+            </div>
+            <label>
+              Special customization notes
+              <textarea id="custom-notes" rows="4" placeholder="Add hidden side pockets, extra shoulder room, or fabric preferences"></textarea>
+            </label>
+            <label class="save-profile">
+              <input type="checkbox" id="save-profile" />
+              Save & lock profile for instant re-ordering
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" id="prev-step" class="btn btn-secondary" disabled>Previous</button>
+            <button type="button" id="next-step" class="btn">Next</button>
+          </div>
+          <div id="measurement-output" class="estimate-output">Complete the form to save your profile.</div>
+        </form>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Testimonials</p>
+          <h2>Trusted by clients who love bold, personalized fashion.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <p>“The process felt premium from start to finish. My coat fit perfectly.”</p>
+            <strong>— Ada, Abuja</strong>
+          </article>
+          <article class="testimonial-card">
+            <p>“The customizer made ordering so simple, and delivery was fast.”</p>
+            <strong>— Tunde, Lagos</strong>
+          </article>
+        </div>
+      </section>
+
+      <section id="tracking" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Order & Booking Tracker</p>
+          <h2>Keep clients informed from cut to dispatch.</h2>
+        </div>
+        <div class="tracker-card">
+          <div class="tracker-progress">
+            <div id="progress-bar"></div>
+          </div>
+          <div class="tracker-steps">
+            <button class="step-pill active" data-step="0">Fabric Cut</button>
+            <button class="step-pill" data-step="1">In Sewing</button>
+            <button class="step-pill" data-step="2">Ready for Fitting</button>
+            <button class="step-pill" data-step="3">Dispatched</button>
+          </div>
+          <p id="tracker-status">Your piece is currently being prepared for the next fitting.</p>
+        </div>
+      </section>
+
+      <section id="dashboard" class="section split-layout">
+        <div>
+          <p class="eyebrow">Client Dashboard</p>
+          <h2>Saved sizing profiles and booking history in one place.</h2>
+          <p>Use this space to manage appointments and follow the progress of every order.</p>
+        </div>
+        <div class="dashboard-list">
+          <article>
+            <h3>Next fitting</h3>
+            <p>Thursday · 4:30 PM · Studio Room 2</p>
+          </article>
+          <article>
+            <h3>Saved profile</h3>
+            <p>Chest 88 · Waist 70 · Hips 94</p>
+          </article>
+          <article>
+            <h3>Recent order</h3>
+            <p>Utility Jacket · Status: Ready for Fitting</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-card">
+        <p class="eyebrow">Contact</p>
+        <h2>Let clients reach you easily.</h2>
+        <p>Share your email, booking requests, or custom order inquiries here.</p>
+        <form class="contact-form">
+          <input type="text" placeholder="Your name" />
+          <input type="email" placeholder="Your email" />
+          <textarea rows="4" placeholder="Tell us about your order or fitting request"></textarea>
+          <button type="submit" class="btn">Send inquiry</button>
+        </form>
+        <div class="contact-actions">
+          <a class="btn" href="mailto:philipwisdom403@gmail.com">Email philipwisdom403@gmail.com</a>
+          <a class="btn btn-secondary" href="tel:+2348122304728">Call 08122304728</a>
+          <a class="btn" href="https://wa.me/2348122304728">WhatsApp 08122304728</a>
+          <a class="btn" href="https://www.tiktok.com/@n@benny's klothing">TikTok @benny's klothing</a>
+          <a class="btn btn-secondary" href="https://github.com/philipwisdom403-dot">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Benny's Unisex Clothing · Crafted for bold, modern tailoring.</p>
+      <p><a href="mailto:philipwisdom403@gmail.com">philipwisdom403@gmail.com</a> · <a href="tel:+2348122304728">08122304728</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
