@@ -11,6 +11,8 @@ const unitButtons = document.querySelectorAll('.unit-option');
 const wearerRadios = document.querySelectorAll('input[name="wearer-type"]');
 const underbustField = document.getElementById('underbust-field');
 const sleeveOptions = document.querySelectorAll('.option-pill');
+const contactForm = document.getElementById('contact-form');
+const contactStatus = document.getElementById('contact-status');
 
 const stepTitles = [
   'Profile & preferred fit',
@@ -130,6 +132,32 @@ form.addEventListener('submit', (event) => {
   event.preventDefault();
 });
 
+if (contactForm) {
+  contactForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    contactStatus.textContent = 'Sending your order...';
+
+    const formData = new FormData(contactForm);
+    fetch(contactForm.action, {
+      method: contactForm.method,
+      body: formData,
+      headers: {
+        Accept: 'application/json',
+      },
+    })
+      .then((response) => {
+        if (response.ok) {
+          contactStatus.textContent = 'Order submitted successfully. Thank you!';
+          contactForm.reset();
+        } else {
+          contactStatus.textContent = 'Unable to send your order. Please try again.';
+        }
+      })
+      .catch(() => {
+        contactStatus.textContent = 'Unable to send your order. Please try again.';
+      });
+  });
+}
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
