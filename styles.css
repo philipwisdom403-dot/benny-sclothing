@@ -590,7 +590,15 @@ main {
   display: grid;
   gap: 0.8rem;
   max-width: 700px;
+  width: 100%;
   margin: 1rem auto 1.2rem;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+  width: 100%;
+  min-width: 0;
 }
 
 .contact-form input,
@@ -602,12 +610,105 @@ main {
   color: var(--text);
 }
 
+.contact-form button {
+  font-weight: 700;
+}
+
 .contact-actions {
   display: flex;
   justify-content: center;
   gap: 0.8rem;
   flex-wrap: wrap;
   margin-top: 1rem;
+}
+
+.estimate-output {
+  word-break: break-word;
+}
+
+@media (max-width: 900px) {
+  .hero,
+  .split-layout,
+  .card-grid,
+  .gallery-grid,
+  .services-grid,
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-card,
+  .hero-card,
+  .service-card,
+  .testimonial-card,
+  .product-card,
+  .dashboard-list article,
+  .tracker-card {
+    padding: 1rem;
+  }
+
+  .section-heading,
+  .hero-copy,
+  .hero-card,
+  .contact-card {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 680px) {
+  .topbar {
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    padding: 1rem;
+  }
+
+  main {
+    padding: 1rem 1rem 3rem;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-copy,
+  .hero-card,
+  .section-heading,
+  .contact-card,
+  .card-form {
+    width: 100%;
+  }
+
+  .hero h1,
+  .section h2,
+  .section p,
+  .contact-card p,
+  .dashboard-list p {
+    word-break: break-word;
+  }
+
+  .contact-card {
+    text-align: left;
+  }
+
+  .contact-actions {
+    justify-content: stretch;
+  }
+
+  .contact-actions .btn,
+  .contact-actions .btn-secondary {
+    width: 100%;
+  }
 }
 
 .footer {

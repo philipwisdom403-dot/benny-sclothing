@@ -385,11 +385,15 @@
         <p class="eyebrow">Contact</p>
         <h2>Let clients reach you easily.</h2>
         <p>Share your email, booking requests, or custom order inquiries here.</p>
-        <form class="contact-form">
-          <input type="text" placeholder="Your name" />
-          <input type="email" placeholder="Your email" />
-          <textarea rows="4" placeholder="Tell us about your order or fitting request"></textarea>
-          <button type="submit" class="btn">Send inquiry</button>
+        <form id="contact-form" class="contact-form" action="https://formspree.io/f/xvkpggqp" method="POST">
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="email" name="_replyto" placeholder="Your email" required />
+          <input type="text" name="subject" placeholder="Order subject or item" required />
+          <textarea name="message" rows="4" placeholder="Tell us about your order or fitting request" required></textarea>
+          <input type="hidden" name="_subject" value="New order from Benny's site" />
+          <input type="hidden" name="_captcha" value="false" />
+          <button type="submit" class="btn">Send order</button>
+          <div class="estimate-output">Enter your order details and send to receive email confirmation.</div>
         </form>
         <div class="contact-actions">
           <a class="btn" href="mailto:philipwisdom403@gmail.com">Email philipwisdom403@gmail.com</a>
